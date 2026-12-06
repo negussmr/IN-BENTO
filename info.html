@@ -11,13 +11,14 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
+<div id="loader"><div class="lb"><i></i><i></i><i></i><i></i></div><p class="lt">IN-BENTO</p><p class="ls">Packing your bento...</p></div>
+<script>try{if(sessionStorage.getItem("seen"))document.getElementById("loader").remove()}catch(e){}</script>
+<noscript><style>#loader{display:none}</style></noscript>
+<header>
+<div class="demo">DEMO WEBSITE: you can try ordering, but no real order, payment or delivery will happen.</div>
+<div class="wrap">
 <a class="brand" href="index.html">IN-BENTO</a>
-<nav>
-<a href="index.html">Home</a>
-<a href="order.html">Order</a>
-<a href="info.html" class="on">Info</a>
-</nav></div></header>
+<nav><a href="index.html">Home</a><a href="order.html">Order</a><a href="prices.html">Prices</a><a href="track.html">Track</a><a href="info.html" class="on">Info</a></nav></div></header>
 
 <main>
 <div class="wrap page-title"><h1>About IN-BENTO</h1>
@@ -40,30 +41,22 @@
 <section><div class="wrap">
 <h2>Who It&rsquo;s For</h2><p class="sub">Our customers</p>
 <div class="grid">
-<div class="card"><h3>Students</h3><p>Affordable, filling meals for school breaks.</p></div>
-<div class="card"><h3>Young Professionals</h3><p>Quick, satisfying lunch-break meals.</p></div>
-<div class="card"><h3>Food Enthusiasts</h3><p>Try your own food combinations.</p></div>
-<div class="card"><h3>Health-Conscious</h3><p>Pick your own rice, ulam, and sides.</p></div>
+<div class="card"><h3>Students</h3><p>Senior high school and college students who want affordable, filling meals.</p></div>
+<div class="card"><h3>Teachers &amp; Staff</h3><p>Quick, satisfying meals during the school day.</p></div>
+<div class="card"><h3>Office Workers</h3><p>Convenient lunch-break meals near the workplace.</p></div>
+<div class="card"><h3>Parents &amp; Food Lovers</h3><p>Mix your own combinations at a fair price.</p></div>
 </div></div></section>
 
 <section class="alt"><div class="wrap">
-<h2>The Menu</h2><p class="sub">Four rice varieties, ten viands</p>
-<div class="grid">
-<div class="card"><h3>Rice</h3><div class="chips"><span>Java Rice</span><span>Adobo Rice</span><span>Regular Rice</span><span>Fried Rice</span></div></div>
-<div class="card"><h3>Ulam &amp; Dishes</h3><div class="chips"><span>Adobo</span><span>Kare-Kare</span><span>Chicken Inasal</span><span>Pakbet</span><span>Chopsuey</span><span>Tocino</span><span>Ampalaya</span><span>Tapa</span><span>Hotdog</span><span>Fried Chicken</span></div></div>
-</div></div></section>
+<h2>How We Compare</h2><p class="sub">Price and product at a glance</p>
+<div class="scroll"><table><tr><th>Business</th><th>Product</th><th>Price</th></tr><tr><td>Local carinderias</td><td>Fixed rice meals, limited viands</td><td>&#8369;70 &ndash; &#8369;120</td></tr><tr><td>Fast-food chains</td><td>Standardized rice meals, set combos</td><td>&#8369;99 &ndash; &#8369;190</td></tr><tr><td>School canteen</td><td>Simple, limited options</td><td>&#8369;60 &ndash; &#8369;100</td></tr><tr><td>Street food vendors</td><td>Affordable but inconsistent quality</td><td>&#8369;40 &ndash; &#8369;90</td></tr><tr class="hl"><td class="hl">IN-BENTO</td><td>Customizable bento, quality packaging, eco-friendly</td><td>&#8369;130 &ndash; &#8369;245</td></tr></table></div>
+</div></section>
 
 <section><div class="wrap">
-<h2>Pricing</h2><p class="sub">Cost-plus pricing with a 30% markup. Prices vary by your combination.</p>
-<div class="price">
-<h3 style="color:var(--red);margin-bottom:8px">Sample: Kare-Kare with Java Rice</h3>
-<div><span>Kare-Kare</span><span>&#8369;82.00</span></div>
-<div><span>Java Rice</span><span>&#8369;8.00</span></div>
-<div><span>Packaging &amp; operations</span><span>&#8369;38.00</span></div>
-<div><span>Total cost</span><span>&#8369;128.00</span></div>
-<div><span>30% markup</span><span>&#8369;38.40</span></div>
-<div class="tot"><span>Final selling price</span><span>&#8369;170.00</span></div>
-</div></div></section>
+<h2>Pricing</h2><p class="sub">Cost-plus pricing with a 30% markup</p>
+<div class="card"><p>Each bento is priced from its real cost: the viand, the rice, packaging, and operating expenses, plus a 30% markup, rounded up to the nearest &#8369;5. That gives 40 combinations from &#8369;130 to &#8369;245.</p>
+<a class="btn" href="prices.html">See the Full Price List</a></div>
+</div></section>
 
 <section class="alt"><div class="wrap">
 <h2>Return &amp; Recycle</h2><p class="sub">Good for you, good for the planet</p>
@@ -73,7 +66,9 @@
 
 <footer>
 <p class="tag">Mix Your Cravings, Enjoy Every Serving!</p>
-<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals</p>
+<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals &middot; Demo website</p>
 </footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

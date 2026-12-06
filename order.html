@@ -4,34 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Order | IN-BENTO</title>
-<meta name="description" content="Online ordering for IN-BENTO is coming soon.">
+<meta name="description" content="Build your own IN-BENTO. This is a demo ordering page.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
+<div id="loader"><div class="lb"><i></i><i></i><i></i><i></i></div><p class="lt">IN-BENTO</p><p class="ls">Packing your bento...</p></div>
+<script>try{if(sessionStorage.getItem("seen"))document.getElementById("loader").remove()}catch(e){}</script>
+<noscript><style>#loader{display:none}</style></noscript>
+<header>
+<div class="demo">DEMO WEBSITE: you can try ordering, but no real order, payment or delivery will happen.</div>
+<div class="wrap">
 <a class="brand" href="index.html">IN-BENTO</a>
-<nav>
-<a href="index.html">Home</a>
-<a href="order.html" class="on">Order</a>
-<a href="info.html">Info</a>
-</nav></div></header>
+<nav><a href="index.html">Home</a><a href="order.html" class="on">Order</a><a href="prices.html">Prices</a><a href="track.html">Track</a><a href="info.html">Info</a></nav></div></header>
 
 <main>
-<div class="wrap soon">
-<div class="page-title"><h1>Order Your Bento</h1></div>
-<p class="big" style="font-family:'Playfair Display',serif;font-size:clamp(2.4rem,9vw,4.5rem);color:var(--orange);font-weight:900">Coming Soon!</p>
-<p>We are cooking up our online ordering page. Soon you will be able to build your own IN-BENTO right here.</p>
-<p>In the meantime, take a look at what you will be able to choose from.</p>
-<a class="btn" href="index.html">Back to Home</a><a class="btn alt" href="info.html">See Menu &amp; Info</a>
+<div class="wrap page-title"><h1>Build Your Bento</h1>
+<p class="tag">Demo ordering: no real food, payment or delivery</p></div>
+<div class="wrap stack" style="padding-bottom:50px">
+<div class="step"><h2>1. Choose your rice</h2><div class="opts" id="rice"></div></div>
+<div class="step"><h2>2. Pick your ulam</h2><p class="sub" style="text-align:left;margin:4px 0">Tap a dish to add it. Prices change with your rice.</p><div class="vg" id="viands"></div></div>
+<div class="step"><h2>3. Your bento list</h2><div class="card" id="cart"></div></div>
+<div class="step"><h2>4. Your details</h2>
+<form class="card" id="f">
+<label for="name">Full name</label><input id="name" name="name" required autocomplete="name">
+<label for="email">Email (for your demo receipt)</label><input id="email" name="email" type="email" required autocomplete="email">
+<label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" required autocomplete="tel">
+<label for="address">Delivery address</label><textarea id="address" name="address" rows="2" required></textarea>
+<label for="pay">Payment method</label>
+<select id="pay" name="pay"><option>Cash on Delivery</option><option>GCash (demo, no real payment)</option></select>
+<label for="notes">Notes (optional)</label><input id="notes" name="notes">
+<label><input type="checkbox" required> I understand this is a <b>demo website</b>. No real order, payment or delivery will happen.</label>
+<p class="err" id="err"></p>
+<button class="btn" type="submit">Place Demo Order</button>
+</form></div>
 </div>
 </main>
 
 <footer>
 <p class="tag">Mix Your Cravings, Enjoy Every Serving!</p>
-<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals</p>
+<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals &middot; Demo website</p>
 </footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="order.js"></script>
 </body>
 </html>

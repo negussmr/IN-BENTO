@@ -1,0 +1,57 @@
+<div style="font-family: system-ui, sans-serif, Arial; font-size: 14px; color: #333; padding: 14px 8px; background-color: #f5f5f5;">
+  <div style="max-width: 600px; margin: auto; background-color: #fff">
+    <div style="background-color: #c91a1a; padding: 18px 16px; color: #fbf6cf">
+      <span style="font-size: 24px; font-weight: bold; letter-spacing: 3px">IN-BENTO</span><br />
+      <span style="font-style: italic">Mix Your Cravings, Enjoy Every Serving!</span>
+    </div>
+    <div style="background-color: #c29a2b; color: #2a2322; text-align: center; font-weight: bold; padding: 8px; font-size: 12px">
+      DEMO ORDER: no real order, payment or delivery happened.
+    </div>
+    <div style="padding: 0 16px">
+      <p>Hi {{to_name}}, thank you for trying IN-BENTO! Your demo order has been delivered. Your receipt PDF downloads from the order page.</p>
+      <div style="text-align: left; font-size: 14px; padding-bottom: 4px; border-bottom: 2px solid #333">
+        <strong>Order # {{order_id}}</strong>
+      </div>
+      {{#orders}}
+      <table style="width: 100%; border-collapse: collapse">
+        <tr style="vertical-align: top">
+          <td style="padding: 16px 8px 0 4px; width: 100%">
+            <div>{{name}}</div>
+            <div style="font-size: 14px; color: #888; padding-top: 4px">QTY: {{units}}</div>
+          </td>
+          <td style="padding: 16px 4px 0 0; white-space: nowrap">
+            <strong>₱{{price}}</strong>
+          </td>
+        </tr>
+      </table>
+      {{/orders}}
+      <div style="padding: 24px 0">
+        <div style="border-top: 2px solid #333"></div>
+      </div>
+      <table style="border-collapse: collapse; width: 100%; text-align: right">
+        <tr>
+          <td style="width: 60%"></td>
+          <td>Payment</td>
+          <td style="padding: 8px">{{payment}}</td>
+        </tr>
+        <tr>
+          <td style="width: 60%"></td>
+          <td style="border-top: 2px solid #333">
+            <strong style="white-space: nowrap">Order Total</strong>
+          </td>
+          <td style="padding: 16px 8px; border-top: 2px solid #333; white-space: nowrap">
+            <strong>₱{{cost.total}}</strong>
+          </td>
+        </tr>
+      </table>
+      <p>Deliver to: {{address}}</p>
+      <p>Return your bento box to earn Return-and-Recycle rewards.</p>
+    </div>
+  </div>
+  <div style="max-width: 600px; margin: auto">
+    <p style="color: #999">
+      This email was sent to {{email}}<br />
+      You received it because you placed a demo order on the IN-BENTO website.
+    </p>
+  </div>
+</div>

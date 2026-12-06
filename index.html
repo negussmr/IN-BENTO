@@ -4,28 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IN-BENTO | Mix Your Cravings, Enjoy Every Serving!</title>
-<meta name="description" content="IN-BENTO is a customizable Filipino bento meal. Pick your rice, ulam and sides.">
+<meta name="description" content="IN-BENTO is a customizable Filipino bento meal from P130 to P245. Pick your rice and ulam.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
+<div id="loader"><div class="lb"><i></i><i></i><i></i><i></i></div><p class="lt">IN-BENTO</p><p class="ls">Packing your bento...</p></div>
+<script>try{if(sessionStorage.getItem("seen"))document.getElementById("loader").remove()}catch(e){}</script>
+<noscript><style>#loader{display:none}</style></noscript>
+<header>
+<div class="demo">DEMO WEBSITE: you can try ordering, but no real order, payment or delivery will happen.</div>
+<div class="wrap">
 <a class="brand" href="index.html">IN-BENTO</a>
-<nav>
-<a href="index.html" class="on">Home</a>
-<a href="order.html">Order</a>
-<a href="info.html">Info</a>
-</nav></div></header>
+<nav><a href="index.html" class="on">Home</a><a href="order.html">Order</a><a href="prices.html">Prices</a><a href="track.html">Track</a><a href="info.html">Info</a></nav></div></header>
 
 <main>
 <div class="wrap hero">
 <div>
 <h1>IN-BENTO</h1>
 <p class="tag">Mix Your Cravings, Enjoy Every Serving!</p>
-<p>Build your own Filipino bento box. Choose your rice, pick your ulam, add your sides, and enjoy a meal that is truly yours.</p>
-<a class="btn" href="order.html">Order Now</a><a class="btn alt" href="info.html">Learn More</a>
+<p>Build your own Filipino bento box. Choose your rice, pick your ulam, and enjoy a complete meal from <b>&#8369;130 to &#8369;245</b>. Pick from 40 possible combinations.</p>
+<a class="btn" href="order.html">Order Now (Demo)</a><a class="btn alt" href="prices.html">See Prices</a>
 </div>
 <img src="assets/logo.webp" alt="IN-BENTO red bento box filled with rice, fried chicken, kare-kare and vegetables">
 </div>
@@ -35,22 +36,22 @@
 <div class="grid">
 <div class="card"><div class="n">1</div><h3>Choose your rice</h3><p>Java, adobo, regular, or fried.</p></div>
 <div class="card"><div class="n">2</div><h3>Select your ulam</h3><p>Ten Filipino favorites to pick from.</p></div>
-<div class="card"><div class="n">3</div><h3>Add your sides</h3><p>Fill the other compartments your way.</p></div>
-<div class="card"><div class="n">4</div><h3>Enjoy!</h3><p>Your customized IN-BENTO is ready.</p></div>
+<div class="card"><div class="n">3</div><h3>Place your order</h3><p>Add your details and choose how to pay.</p></div>
+<div class="card"><div class="n">4</div><h3>Get your receipt</h3><p>Your receipt downloads and emails automatically after delivery.</p></div>
 </div></div></section>
 
 <section><div class="wrap">
 <h2>Our Menu</h2><p class="sub">Mix and match any combination</p>
 <div class="grid">
 <div class="card"><h3>Rice Options</h3><div class="chips"><span>Java Rice</span><span>Adobo Rice</span><span>Regular Rice</span><span>Fried Rice</span></div></div>
-<div class="card"><h3>Ulam &amp; Dishes</h3><div class="chips"><span>Adobo</span><span>Kare-Kare</span><span>Chicken Inasal</span><span>Pakbet</span><span>Chopsuey</span><span>Tocino</span><span>Ampalaya</span><span>Tapa</span><span>Hotdog</span><span>Fried Chicken</span></div></div>
+<div class="card"><h3>Ulam &amp; Dishes</h3><div class="chips"><span>Adobo</span><span>Kare-Kare</span><span>Chicken Inasal</span><span>Pakbet</span><span>Chopsuey</span><span>Tocino</span><span>Ginisang Ampalaya</span><span>Beef Tapa</span><span>Fried Hotdog</span><span>Fried Chicken</span></div></div>
 </div></div></section>
 
 <section class="alt"><div class="wrap">
 <h2>Why IN-BENTO?</h2><p class="sub">Good food, flexibility, and value in one box</p>
 <div class="grid">
-<div class="card"><h3>Affordable</h3><p>Satisfying meals that fit different budgets.</p></div>
-<div class="card"><h3>Customizable</h3><p>Mix and match rice, viands, and sides.</p></div>
+<div class="card"><h3>Affordable</h3><p>Meals from &#8369;130 that fit different budgets.</p></div>
+<div class="card"><h3>Customizable</h3><p>Mix and match rice and viands your way.</p></div>
 <div class="card"><h3>Filipino Flavors</h3><p>Homemade dishes that satisfy your cravings.</p></div>
 <div class="card"><h3>Practical</h3><p>Neat compartments, easy to carry and enjoy.</p></div>
 </div></div></section>
@@ -63,7 +64,9 @@
 
 <footer>
 <p class="tag">Mix Your Cravings, Enjoy Every Serving!</p>
-<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals</p>
+<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals &middot; Demo website</p>
 </footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

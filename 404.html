@@ -11,20 +11,23 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
+<div id="loader"><div class="lb"><i></i><i></i><i></i><i></i></div><p class="lt">IN-BENTO</p><p class="ls">Packing your bento...</p></div>
+<script>try{if(sessionStorage.getItem("seen"))document.getElementById("loader").remove()}catch(e){}</script>
+<noscript><style>#loader{display:none}</style></noscript>
+<header>
+<div class="demo">DEMO WEBSITE: you can try ordering, but no real order, payment or delivery will happen.</div>
+<div class="wrap">
 <a class="brand" href="index.html">IN-BENTO</a>
-<nav>
-<a href="index.html">Home</a>
-<a href="order.html">Order</a>
-<a href="info.html">Info</a>
-</nav></div></header>
+<nav><a href="index.html">Home</a><a href="order.html">Order</a><a href="prices.html">Prices</a><a href="track.html">Track</a><a href="info.html">Info</a></nav></div></header>
 
-<main><div class="wrap soon"><p class="big" style="font-family:'Playfair Display',serif;font-size:4rem;color:var(--orange);font-weight:900;margin-top:50px">404</p>
+<main><div class="wrap soon"><p style="font-family:'Playfair Display',serif;font-size:4rem;color:var(--orange);font-weight:900;margin-top:50px">404</p>
 <p>This page isn&rsquo;t on the menu.</p><a class="btn" href="index.html">Back to Home</a></div></main>
 
 <footer>
 <p class="tag">Mix Your Cravings, Enjoy Every Serving!</p>
-<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals</p>
+<p>&copy; 2026 IN-BENTO &middot; Customizable Filipino bento meals &middot; Demo website</p>
 </footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
